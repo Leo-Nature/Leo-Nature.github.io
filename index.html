@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#0d1826">
+    <title>王亦辰 · Leo Wang</title>
+    <link rel="icon" href="data:,">
+    <link rel="stylesheet" href="style.css">
+    <script src="cover.js" defer></script>
+  </head>
+  <body>
+    <main>
+      <section class="cover" id="home" aria-labelledby="site-name" tabindex="-1">
+        <div class="scenery" aria-hidden="true">
+          <noscript><img class="landscape active" id="patagonia" src="assets/patagonia.webp" alt=""></noscript>
+        </div>
+
+        <header>
+          <nav aria-label="个人介绍" data-label="nav">
+            <a href="#about" data-text="about">关于我</a>
+            <button data-panel="interests" data-text="interests" aria-haspopup="dialog">研究兴趣</button>
+          </nav>
+          <div class="language" role="group" aria-label="语言 / Language">
+            <button lang="zh-CN" aria-pressed="true" data-lang="zh">中</button>
+            <span aria-hidden="true">/</span>
+            <button lang="en" aria-pressed="false" data-lang="en">EN</button>
+          </div>
+        </header>
+
+        <div class="cover-intro">
+          <h1 id="site-name" lang="en" aria-label="Leo Wang"><span>Leo</span> <span>Wang</span></h1>
+          <p class="signature" lang="zh-CN">王亦辰</p>
+          <div class="rule"></div>
+          <p class="statement"><span data-text="line1">我在上海交通大学学习智能感知工程，</span><span data-text="line2">关注计算机视觉与机器人感知。</span></p>
+        </div>
+      </section>
+
+      <section id="about" aria-labelledby="profile-title" tabindex="-1">
+        <div class="profile">
+          <div class="profile-heading">
+            <h2 id="profile-title"><span lang="en">About me</span><span lang="zh-CN">关于我</span></h2>
+            <div class="profile-nav">
+              <div class="language" role="group" aria-label="语言 / Language">
+                <button lang="zh-CN" aria-pressed="true" data-lang="zh">中</button>
+                <span aria-hidden="true">/</span>
+                <button lang="en" aria-pressed="false" data-lang="en">EN</button>
+              </div>
+              <a href="#home" class="to-top" data-label="home">
+                <span data-text="home">返回首页</span>
+                <svg width="14" height="20" viewBox="0 0 14 20" aria-hidden="true"><path d="M7 19V1m-6 6 6-6 6 6"/></svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="bio">
+            <div class="intro">
+              <h3><span lang="zh-CN">王亦辰</span><span lang="en">Leo Wang</span></h3>
+              <p data-text="intro">我正在学习计算机视觉，想了解机器人怎样从图像中判断远近，换个视角后又如何认出同一个物体。课余我喜欢带着相机出门。</p>
+            </div>
+
+            <dl class="details">
+              <div>
+                <dt data-text="education">教育背景</dt>
+                <dd><span data-text="school">上海交通大学</span><span class="major" data-text="major">智能感知工程</span></dd>
+              </div>
+              <div>
+                <dt data-text="hobbies">兴趣爱好</dt>
+                <dd data-text="hobbyList">摄影、音乐、篮球、旅行</dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <dialog aria-labelledby="panel-title">
+      <form method="dialog">
+        <button class="close" aria-label="关闭" data-label="close" autofocus>
+          <svg viewBox="0 0 22 22" aria-hidden="true"><path d="m2 2 18 18M20 2 2 20"/></svg>
+        </button>
+      </form>
+      <h2 id="panel-title"></h2>
+      <div id="reading">
+        <p id="lead"></p>
+        <p id="body"></p>
+      </div>
+    </dialog>
+  </body>
+</html>
